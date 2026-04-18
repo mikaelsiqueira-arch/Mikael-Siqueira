@@ -1,0 +1,96 @@
+body {
+    background-color: rgb(248, 234, 219);
+}
+h3 {
+   text-align: ;
+   color: rgb(23, 24, 23);
+}
+body {
+    background-color: #fff8f0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 20px;
+}
+
+h1 {
+    color: #b30000;
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color:black;
+    border-bottom: 2px solid #0e0d0d;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    background-color: #ff6600;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 3px;
+}
+
+nav a:hover {
+    background-color: #b30000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th {
+    background-color: #ff6600;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+form {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+input, select, textarea {
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #b30000;
+}
+

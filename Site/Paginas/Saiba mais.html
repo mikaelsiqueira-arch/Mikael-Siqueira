@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saiba Mais</title>
+     <link rel="StyleSheet" type="text/css" href="style.css"/>
+    <link rel="icon" type="image/png" href="../Icones/food_bank_34dp_8B1A10_FILL0_wght400_GRAD0_opsz40.png"/>
+</head>
+<body>
+    <h2>Formulário de Pedido - Restaurante</h2>
+    <h2 id="mak1"></h2>
+
+<form>
+
+    <fieldset>
+        <legend> Dados do Cliente</legend>
+
+        <label>Nome:</label>
+        <input type="text" name="nome" required><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+
+        <label>Telefone:</label>
+        <input type="tel" name="telefone"><br><br>
+
+        <label>Endereço:</label>
+        <input type="text" name="endereco"><br><br>
+
+        <label>Data do pedido:</label>
+        <input type="date" name="data"><br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend> Escolha seu prato principal</legend>
+
+        <input type="radio" name="prato" value="lasanha" required> Lasanha<br>
+        <input type="radio" name="prato" value="pizza"> Pizza Margherita<br>
+        <input type="radio" name="prato" value="sushi"> Sushi<br>
+        <input type="radio" name="prato" value="hamburguer"> Hambúrguer Artesanal<br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend> Acompanhamentos (escolha mais de um)</legend>
+
+        <input type="checkbox" name="acomp1" required> Batata Frita<br>
+        <input type="checkbox" name="acomp2"> Salada<br>
+        <input type="checkbox" name="acomp3"> Arroz Branco<br>
+        <input type="checkbox" name="acomp4"> Farofa<br>
+        <input type="checkbox" name="acomp5"> Molho Especial<br><br>
+    </fieldset>
+
+    <fieldset>
+        <legend> Bebidas</legend>
+
+        <select name="bebida">
+            <option>Água</option>
+            <option>Refrigerante</option>
+            <option>Suco Natural</option>
+            <option>Chá Gelado</option>
+        </select>
+        <br><br>
+
+        <label>Observações do pedido:</label><br>
+        <textarea rows="4" cols="40"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend> Avaliação do restaurante</legend>
+
+        <label>Nota:</label>
+        <input type="range" min="0" max="10"><br><br>
+
+        <label>Você já pediu aqui antes?</label><br>
+        <input type="radio" name="ja_pediu" value="sim"> Sim
+        <input type="radio" name="ja_pediu" value="nao"> Não
+    </fieldset>
+
+    <br>
+
+    <input type="reset" value="Limpar Pedido">
+    <input type="submit" value="Enviar Pedido">
+
+</form>
+<a href="#mak1">Volte ao ínicio</a>
+
+    
+</body>
+</html>
